@@ -1,8 +1,13 @@
 # Open source by Jules Ivanic
 
-Scala libraries, DuckDB extensions, sbt plugins, a few miscellaneous tools, and a Java library.
+An AWS SDK for Blood, Scala libraries, DuckDB extensions, sbt plugins, a few miscellaneous tools, and a Java library.
 
 ## Projects
+
+### Blood
+
+- **[blood-aws](https://github.com/guizmaii-opensource/blood-aws)** — Unofficial AWS SDK for the [Blood](https://blood-lang.org) language: a client for every AWS service, generated from AWS's Smithy models, on top of the AWS Common Runtime.\
+  Website: [guizmaii-opensource.github.io/blood-aws](https://guizmaii-opensource.github.io/blood-aws/)
 
 ### Scala libraries
 
