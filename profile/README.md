@@ -8,6 +8,7 @@ An AWS SDK for Blood, Scala libraries, DuckDB extensions, sbt plugins, a few mis
 
 - **[blood-aws](https://github.com/guizmaii-opensource/blood-aws)** — Unofficial AWS SDK for the [Blood](https://blood-lang.org) language: a client for every AWS service, generated from AWS's Smithy models, on top of the AWS Common Runtime.\
   Website: [guizmaii-opensource.github.io/blood-aws](https://guizmaii-opensource.github.io/blood-aws/)
+- **[homebrew-tap](https://github.com/guizmaii-opensource/homebrew-tap)** — Homebrew tap for `baws`, the command-line tool of blood-aws: `brew install guizmaii-opensource/tap/baws`.
 
 ### Scala libraries
 
